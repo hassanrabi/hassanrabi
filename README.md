@@ -34,4 +34,4 @@ A command-line banking app written in C to strengthen my programming fundamental
 
 - 🌐 [Portfolio](https://automatex-portfolio.vercel.app/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/hassanrabi15/)
-- ✉️ [Email](mailto: hassanrabi154@gmail.com)
+- ✉️ [Email](mailto:hassanrabi154@gmail.com)
